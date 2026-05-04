@@ -1,0 +1,2890 @@
+{
+  "collection": {
+    "item": [
+      {
+        "id": "5e5b10b8-7d05-440a-a227-ea6d56c4273c",
+        "name": "v1",
+        "item": [
+          {
+            "id": "0db64868-e1f2-4e2a-b164-ce8da1de0a51",
+            "name": "events",
+            "item": [
+              {
+                "id": "777143eb-c3c4-4101-8bd8-a382c8318f18",
+                "name": "Create a new calendar event",
+                "request": {
+                  "name": "Create a new calendar event",
+                  "description": {},
+                  "url": {
+                    "path": [
+                      "v1",
+                      "events"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "POST",
+                  "auth": {
+                    "type": "oauth2",
+                    "oauth2": [
+                      {
+                        "key": "scope",
+                        "value": "OWNER ADMIN"
+                      },
+                      {
+                        "key": "accessTokenUrl",
+                        "value": "https://__OAUTH2_TOKEN_URL__"
+                      },
+                      {
+                        "key": "authUrl",
+                        "value": "https://__OAUTH2_AUTHORIZATION_URL__"
+                      },
+                      {
+                        "key": "grant_type",
+                        "value": "authorization_code"
+                      }
+                    ]
+                  },
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  }
+                },
+                "response": [
+                  {
+                    "id": "a027a794-2416-4d6c-aa8c-29485db8128c",
+                    "name": "Created event",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Created",
+                    "code": 201,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"fugiat consectetur ut velit aliqua\",\n  \"id\": \"Du\",\n  \"title\": \"ipsum\",\n  \"description\": \"velit est consequat aliquip\",\n  \"eventMode\": \"consequat incididunt\",\n  \"eventType\": \"velit est enim\",\n  \"startAt\": \"eiusmod voluptate do\",\n  \"endAt\": \"esse cupidatat Duis veniam\",\n  \"timezone\": \"aliquip\",\n  \"visibility\": \"proident ad ullamco\",\n  \"status\": \"et\",\n  \"maxParticipants\": -59597244.2860222,\n  \"location\": \"aute ut est\",\n  \"locationLat\": 99032502.28798625,\n  \"locationLng\": 4616633.288223609,\n  \"organizerId\": \"Duis\",\n  \"goingCount\": -54353725.648243636,\n  \"slug\": \"do anim\",\n  \"pageViewCount\": -97022609.5873583,\n  \"coverImageUrl\": \"officia ullamco non\",\n  \"ogCardUrl\": \"anim tempor in\",\n  \"moderationStatus\": \"Ut nisi minim\",\n  \"createdAt\": 37487779.9455497,\n  \"updatedAt\": -79156150.28424457\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "a125d22a-07b2-4e23-be03-69e0e2a88394",
+                    "name": "Invalid or malformed request",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Bad Request",
+                    "code": 400,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"details\": {\n    \"qui_c6\": {}\n  }\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "376a61ed-1224-4d79-88b4-f53bc4b942fb",
+                    "name": "Authentication required",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Unauthorized",
+                    "code": 401,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "0578b9be-f8df-456d-a323-f51166ef06c1",
+                    "name": "Insufficient permissions",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Forbidden",
+                    "code": 403,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "9657792c-eb80-4b74-a231-69430c6fdf18",
+                    "name": "Resource not found",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Not Found",
+                    "code": 404,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "bfb2eae5-0e80-4ef1-95c8-8c34fbbcdd0a",
+                    "name": "Unexpected server-side error",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": []
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"title\": \"<string>\",\n  \"eventMode\": \"<string>\",\n  \"startAt\": \"<dateTime>\",\n  \"endAt\": \"<dateTime>\",\n  \"timezone\": \"<string>\",\n  \"visibility\": \"<string>\",\n  \"description\": \"<string>\",\n  \"maxParticipants\": \"<integer>\",\n  \"location\": \"<string>\",\n  \"slug\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Internal Server Error",
+                    "code": 500,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  }
+                ],
+                "event": [],
+                "protocolProfileBehavior": {
+                  "disableBodyPruning": true
+                }
+              },
+              {
+                "id": "6f95f8bc-717a-4a24-a82b-7b248ff73614",
+                "name": "Invite a user to an event",
+                "request": {
+                  "name": "Invite a user to an event",
+                  "description": {},
+                  "url": {
+                    "path": [
+                      "v1",
+                      "events",
+                      ":eventId",
+                      "invites"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": [
+                      {
+                        "disabled": false,
+                        "type": "any",
+                        "value": "<uuid>",
+                        "key": "eventId",
+                        "description": "(Required) Event ID"
+                      }
+                    ]
+                  },
+                  "header": [
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "POST",
+                  "auth": {
+                    "type": "oauth2",
+                    "oauth2": [
+                      {
+                        "key": "scope",
+                        "value": "OWNER ADMIN"
+                      },
+                      {
+                        "key": "accessTokenUrl",
+                        "value": "https://__OAUTH2_TOKEN_URL__"
+                      },
+                      {
+                        "key": "authUrl",
+                        "value": "https://__OAUTH2_AUTHORIZATION_URL__"
+                      },
+                      {
+                        "key": "grant_type",
+                        "value": "authorization_code"
+                      }
+                    ]
+                  },
+                  "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                    "options": {
+                      "raw": {
+                        "language": "json"
+                      }
+                    }
+                  }
+                },
+                "response": [
+                  {
+                    "id": "2367ca61-10cd-4448-93d6-0708906a639e",
+                    "name": "Created event invite",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Created",
+                    "code": 201,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"id\": \"tempor\",\n  \"eventId\": \"consectetur Duis culpa est\",\n  \"inviteeUserId\": \"et voluptate\",\n  \"inviteeEmail\": \"consectetur dolor ut\",\n  \"invitedBy\": \"Ex\",\n  \"role\": \"nostrud occaecat\",\n  \"method\": \"mollit\",\n  \"status\": \"aliquip ea adipisicing\",\n  \"createdAt\": 30994664.715643317\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "25572e95-3375-4326-a11a-a8b9ac88c2c2",
+                    "name": "Invalid or malformed request",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Bad Request",
+                    "code": 400,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"details\": {\n    \"qui_c6\": {}\n  }\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "74a41468-fc8e-490b-b901-4282c87f847e",
+                    "name": "Authentication required",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Unauthorized",
+                    "code": 401,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "13501a0c-8b2d-45da-9813-233bb85d770d",
+                    "name": "Insufficient permissions",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Forbidden",
+                    "code": 403,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "6de946c2-9c9e-47ec-94e7-d107bcd15ce7",
+                    "name": "Resource not found",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Not Found",
+                    "code": 404,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  },
+                  {
+                    "id": "b1f0c8ea-3dd9-4e81-8401-d18dc2f7d93e",
+                    "name": "Unexpected server-side error",
+                    "originalRequest": {
+                      "url": {
+                        "path": [
+                          "v1",
+                          "events",
+                          ":eventId",
+                          "invites"
+                        ],
+                        "host": [
+                          "{{baseUrl}}"
+                        ],
+                        "query": [],
+                        "variable": [
+                          {
+                            "disabled": false,
+                            "type": "any",
+                            "value": "<uuid>",
+                            "key": "eventId",
+                            "description": "(Required) Event ID"
+                          }
+                        ]
+                      },
+                      "header": [
+                        {
+                          "description": {
+                            "content": "Added as a part of security scheme: oauth2",
+                            "type": "text/plain"
+                          },
+                          "key": "Authorization",
+                          "value": "<token>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "User agent",
+                          "key": "X-User-Agent",
+                          "value": "<string>"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "Content type",
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "disabled": false,
+                          "description": "(Required) Authorization",
+                          "key": "Authorization",
+                          "value": "elit cupidatat eu dolor exercitation"
+                        },
+                        {
+                          "key": "Accept",
+                          "value": "application/json"
+                        }
+                      ],
+                      "method": "POST",
+                      "body": {
+                        "mode": "raw",
+                        "raw": "{\n  \"inviteeUserId\": \"<uuid>\",\n  \"inviteeEmail\": \"<email>\",\n  \"role\": \"<string>\"\n}",
+                        "options": {
+                          "raw": {
+                            "language": "json"
+                          }
+                        }
+                      }
+                    },
+                    "status": "Internal Server Error",
+                    "code": 500,
+                    "header": [
+                      {
+                        "disabled": false,
+                        "description": "Cache-Control",
+                        "key": "Cache-Control",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Origin",
+                        "key": "Access-Control-Allow-Origin",
+                        "value": "*"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Headers",
+                        "key": "Access-Control-Allow-Headers",
+                        "value": "Content-Type, Authorization, X-User-Agent"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Access-Control-Allow-Methods",
+                        "key": "Access-Control-Allow-Methods",
+                        "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Strict transport security",
+                        "key": "Strict-Transport-Security",
+                        "value": "max-age=31536000; includeSubDomains; preload"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Vary",
+                        "key": "Vary",
+                        "value": "Accept-Encoding"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Content-Type-Options",
+                        "key": "X-Content-Type-Options",
+                        "value": "nosniff"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Frame-Options",
+                        "key": "X-Frame-Options",
+                        "value": "DENY"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-XSS-Protection",
+                        "key": "X-XSS-Protection",
+                        "value": "1; mode=block"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Content-Security-Policy",
+                        "key": "Content-Security-Policy",
+                        "value": "default-src 'none'"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Operation ID",
+                        "key": "X-Operation-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) X-Powered-By",
+                        "key": "X-Powered-By",
+                        "value": "amesio.com"
+                      },
+                      {
+                        "disabled": false,
+                        "description": "(Required) Request ID",
+                        "key": "X-Request-Id",
+                        "value": "elit cupidatat eu dolor exercitation"
+                      },
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\"\n}",
+                    "cookie": [],
+                    "_postman_previewlanguage": "json"
+                  }
+                ],
+                "event": [],
+                "protocolProfileBehavior": {
+                  "disableBodyPruning": true
+                }
+              }
+            ],
+            "event": []
+          },
+          {
+            "id": "31fe61e9-e0c4-47d3-871a-1129d28743e6",
+            "name": "Get the authenticated user identity",
+            "request": {
+              "name": "Get the authenticated user identity",
+              "description": {},
+              "url": {
+                "path": [
+                  "v1",
+                  "whoami"
+                ],
+                "host": [
+                  "{{baseUrl}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "disabled": false,
+                  "description": "User agent",
+                  "key": "X-User-Agent",
+                  "value": "<string>"
+                },
+                {
+                  "key": "Accept",
+                  "value": "application/json"
+                }
+              ],
+              "method": "GET",
+              "auth": {
+                "type": "oauth2",
+                "oauth2": [
+                  {
+                    "key": "scope",
+                    "value": "OWNER ADMIN"
+                  },
+                  {
+                    "key": "accessTokenUrl",
+                    "value": "https://__OAUTH2_TOKEN_URL__"
+                  },
+                  {
+                    "key": "authUrl",
+                    "value": "https://__OAUTH2_AUTHORIZATION_URL__"
+                  },
+                  {
+                    "key": "grant_type",
+                    "value": "authorization_code"
+                  }
+                ]
+              }
+            },
+            "response": [
+              {
+                "id": "f91d66ae-b28a-4b76-9f9a-a5a9dba3acb3",
+                "name": "Authenticated user identity",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "OK",
+                "code": 200,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"user\",\n  \"id\": \"0328bA03-AcEA-42eB-969c-fa1885b6c6df\",\n  \"name\": \"do pariatur occaecat veniam\",\n  \"email\": \"DrD1JhDa3@YliI6K.yX4HP-.PXDxeX.O9bm.9iYNA7CHS6Y.dXK1Cls.Qy97d02R.4M-.pruhHvAkLxNn\",\n  \"createdAt\": -74225893.7201697,\n  \"updatedAt\": -52018139.51700422,\n  \"deletedAt\": -3012780.9238999635\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              },
+              {
+                "id": "43538086-bfda-49cd-8fd5-a3f776b44ddb",
+                "name": "Invalid or malformed request",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "Bad Request",
+                "code": 400,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"details\": {\n    \"qui_c6\": {}\n  }\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              },
+              {
+                "id": "4e94e358-4588-4033-aad5-a45df32512cd",
+                "name": "Authentication required",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "Unauthorized",
+                "code": 401,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\"\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              },
+              {
+                "id": "28ae65fb-cce2-4e5b-88f8-211a4452ea5a",
+                "name": "Insufficient permissions",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "Forbidden",
+                "code": 403,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\"\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              },
+              {
+                "id": "108bfc12-d9cb-4c01-b017-a2561dd18ae3",
+                "name": "Resource not found",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "Not Found",
+                "code": 404,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\"\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              },
+              {
+                "id": "32bc3c53-7015-40a4-9fcc-a2fb1446482b",
+                "name": "Unexpected server-side error",
+                "originalRequest": {
+                  "url": {
+                    "path": [
+                      "v1",
+                      "whoami"
+                    ],
+                    "host": [
+                      "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                  },
+                  "header": [
+                    {
+                      "description": {
+                        "content": "Added as a part of security scheme: oauth2",
+                        "type": "text/plain"
+                      },
+                      "key": "Authorization",
+                      "value": "<token>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "User agent",
+                      "key": "X-User-Agent",
+                      "value": "<string>"
+                    },
+                    {
+                      "disabled": false,
+                      "description": "(Required) Authorization",
+                      "key": "Authorization",
+                      "value": "elit cupidatat eu dolor exercitation"
+                    },
+                    {
+                      "key": "Accept",
+                      "value": "application/json"
+                    }
+                  ],
+                  "method": "GET",
+                  "body": {}
+                },
+                "status": "Internal Server Error",
+                "code": 500,
+                "header": [
+                  {
+                    "disabled": false,
+                    "description": "Cache-Control",
+                    "key": "Cache-Control",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Origin",
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Headers",
+                    "key": "Access-Control-Allow-Headers",
+                    "value": "Content-Type, Authorization, X-User-Agent"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Access-Control-Allow-Methods",
+                    "key": "Access-Control-Allow-Methods",
+                    "value": "OPTIONS, GET, POST, PUT, PATCH, DELETE"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Strict transport security",
+                    "key": "Strict-Transport-Security",
+                    "value": "max-age=31536000; includeSubDomains; preload"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Vary",
+                    "key": "Vary",
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Content-Type-Options",
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Frame-Options",
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-XSS-Protection",
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Content-Security-Policy",
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'none'"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Operation ID",
+                    "key": "X-Operation-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) X-Powered-By",
+                    "key": "X-Powered-By",
+                    "value": "amesio.com"
+                  },
+                  {
+                    "disabled": false,
+                    "description": "(Required) Request ID",
+                    "key": "X-Request-Id",
+                    "value": "elit cupidatat eu dolor exercitation"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\"\n}",
+                "cookie": [],
+                "_postman_previewlanguage": "json"
+              }
+            ],
+            "event": [],
+            "protocolProfileBehavior": {
+              "disableBodyPruning": true
+            }
+          }
+        ],
+        "event": []
+      }
+    ],
+    "event": [],
+    "variable": [
+      {
+        "type": "string",
+        "value": "https://amesio.com/api",
+        "key": "baseUrl"
+      }
+    ],
+    "info": {
+      "_postman_id": "c81adf1c-ab8e-4e37-9da4-68f0a0e70c46",
+      "name": "Amesio - REST API",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+      "description": {
+        "content": "REST API Reference\n\nContact Support:\n Name: Amesio Support\n Email: support@amesio.com",
+        "type": "text/plain"
+      }
+    }
+  }
+}
