@@ -2,15 +2,15 @@
   "collection": {
     "item": [
       {
-        "id": "0904d919-5712-4b30-bf4b-4866bed333c5",
+        "id": "ca2a9912-559f-4d1a-ae4e-5afb59a14b44",
         "name": "v1",
         "item": [
           {
-            "id": "debe5b3c-88de-439f-bb1f-e60bf8a9641b",
+            "id": "5447adbd-868e-45c0-bffb-f53612402ffc",
             "name": "events",
             "item": [
               {
-                "id": "4b8948f1-9cb1-4268-bc8d-184f141d756e",
+                "id": "643c9964-9d20-42c1-8c7d-f37c08da79af",
                 "name": "Create a new calendar event",
                 "request": {
                   "name": "Create a new calendar event",
@@ -70,7 +70,7 @@
                 },
                 "response": [
                   {
-                    "id": "fc9f0470-6249-4363-ae2c-7762d6f4e222",
+                    "id": "fd499a09-da35-42e3-871e-8c0f8bb823cc",
                     "originalRequest": {
                       "url": {
                         "path": [
@@ -121,7 +121,7 @@
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "4f6db153-91d2-4c89-877e-0e49aa547446",
+                    "id": "f8513220-556d-48e3-85b6-0ae76892f337",
                     "name": "Invalid or malformed request",
                     "originalRequest": {
                       "url": {
@@ -168,12 +168,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"Lorem aliqua eu\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"nostrud officia nisi commod\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "75284765-c2fb-41fc-a598-5139412317b8",
+                    "id": "3d7ccffb-9db1-4043-b2a4-78258efd931b",
                     "name": "Authentication required",
                     "originalRequest": {
                       "url": {
@@ -220,12 +220,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"eiusmod eu\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"laborum velit ut\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "b9de8fdd-637b-4719-9994-4dc5ab6ef0cb",
+                    "id": "5821af6f-876d-4a38-8dcd-57a44fc754da",
                     "name": "Insufficient permissions",
                     "originalRequest": {
                       "url": {
@@ -272,12 +272,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"in\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"nostrud irure\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "4d8e177a-67ab-4f2b-84a8-33992a76867e",
+                    "id": "fa47ea80-efbb-477c-bb5e-3cbe90269e0d",
                     "name": "Resource not found",
                     "originalRequest": {
                       "url": {
@@ -324,12 +324,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"enim velit ea\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"voluptate ea Lorem\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "d6986e61-8072-47e9-9299-b3c873946451",
+                    "id": "0d642af9-884f-4369-bd1b-3d6d853920ec",
                     "name": "Unexpected server-side error",
                     "originalRequest": {
                       "url": {
@@ -376,7 +376,7 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"irure occaecat aliquip Duis\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"ad occaecat nulla\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   }
@@ -387,7 +387,7 @@
                 }
               },
               {
-                "id": "3d58006c-84a7-4dd7-b497-4bf7c28980e0",
+                "id": "9b99f77d-35ec-4440-9ef4-97047fc1f421",
                 "name": "Invite a user to an event",
                 "request": {
                   "name": "Invite a user to an event",
@@ -457,7 +457,7 @@
                 },
                 "response": [
                   {
-                    "id": "8dcec5ef-4ac2-418e-8f07-31b28148e09c",
+                    "id": "3dabf44f-a9dc-46c5-b7b8-29fabf3dcb43",
                     "originalRequest": {
                       "url": {
                         "path": [
@@ -518,7 +518,7 @@
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "85fb573b-f3d5-4301-8d18-c2587fb87c93",
+                    "id": "be52a482-c390-4bb5-b38c-d812f9079f07",
                     "name": "Invalid or malformed request",
                     "originalRequest": {
                       "url": {
@@ -575,12 +575,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"Lorem aliqua eu\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"nostrud officia nisi commod\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "9ee2e507-ecc9-4cb5-840f-b12a2c4ff271",
+                    "id": "546b8aff-a2e9-456f-95fe-10dcb6f305d0",
                     "name": "Authentication required",
                     "originalRequest": {
                       "url": {
@@ -637,12 +637,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"eiusmod eu\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"laborum velit ut\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "d57dcc16-d775-4acc-9756-eddf422495ca",
+                    "id": "188d4715-7944-4e08-a1bc-2ba41565c147",
                     "name": "Insufficient permissions",
                     "originalRequest": {
                       "url": {
@@ -699,12 +699,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"in\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"nostrud irure\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "22f311ce-21ec-47eb-a560-4ac699c779c7",
+                    "id": "32756efb-3c7c-4000-aca7-08f3df7a679d",
                     "name": "Resource not found",
                     "originalRequest": {
                       "url": {
@@ -761,12 +761,12 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"enim velit ea\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"voluptate ea Lorem\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   },
                   {
-                    "id": "b3939522-771d-46bf-922d-2a8529043127",
+                    "id": "e27235f7-b761-40f0-aeb5-bd12740eab40",
                     "name": "Unexpected server-side error",
                     "originalRequest": {
                       "url": {
@@ -823,7 +823,7 @@
                         "value": "application/json"
                       }
                     ],
-                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"irure occaecat aliquip Duis\",\n  \"details\": {}\n}",
+                    "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"ad occaecat nulla\",\n  \"details\": {}\n}",
                     "cookie": [],
                     "_postman_previewlanguage": "json"
                   }
@@ -837,7 +837,7 @@
             "event": []
           },
           {
-            "id": "7d71041f-2a95-4bcc-a484-238d3c2f43f9",
+            "id": "347ad0b5-8c21-4da0-b0fb-46de13d79406",
             "name": "Get the authenticated user identity",
             "request": {
               "name": "Get the authenticated user identity",
@@ -885,7 +885,7 @@
             },
             "response": [
               {
-                "id": "ec4f8678-2106-4351-ba00-14aea6e3eb52",
+                "id": "72309000-ffa2-4e72-b770-c7c5517d18f4",
                 "originalRequest": {
                   "url": {
                     "path": [
@@ -924,12 +924,12 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"user\",\n  \"id\": \"8e64b84a-10d0-461b-a964-eb0dd56eae59\",\n  \"name\": \"John Doe\",\n  \"email\": \"user@example.com\",\n  \"avatarUrl\": \"https://cdn.amesio.com/avatars/V1StGXR8_Z5jdHi6B-myT.webp\",\n  \"avatarConfig\": {\n    \"type\": \"avatar\",\n    \"config\": {\n      \"cillum4f\": {}\n    }\n  },\n  \"avatarReview\": {\n    \"status\": \"pending\",\n    \"submittedAt\": \"2026-09-23T10:30:00.000Z\",\n    \"decidedAt\": null,\n    \"previewUrl\": null\n  },\n  \"createdAt\": 605660400000,\n  \"updatedAt\": 1097013600000,\n  \"deletedAt\": null,\n  \"preferences\": {\n    \"locale\": \"en-US\",\n    \"fontSize\": 14,\n    \"theme\": \"dark\",\n    \"highContrast\": false,\n    \"reducedMotion\": false,\n    \"accent\": \"amber\",\n    \"density\": \"comfortable\",\n    \"conflictDisplay\": \"badge\",\n    \"dateFormat\": \"DD/MM/YYYY\",\n    \"timeFormat\": \"24h\",\n    \"weekStart\": \"monday\",\n    \"schedule\": {\n      \"showWeekNumbers\": true,\n      \"startHour\": 8,\n      \"endHour\": 20,\n      \"showWeekends\": true,\n      \"showDeclined\": false,\n      \"colorByGroup\": false,\n      \"eventStyle\": \"filled\"\n    }\n  },\n  \"dateOfBirth\": \"1995-04-23\",\n  \"country\": \"NL\"\n}",
+                "body": "{\n  \"kind\": \"user\",\n  \"id\": \"8e64b84a-10d0-461b-a964-eb0dd56eae59\",\n  \"name\": \"John Doe\",\n  \"email\": \"user@example.com\",\n  \"avatarUrl\": \"https://cdn.amesio.com/avatars/V1StGXR8_Z5jdHi6B-myT.webp\",\n  \"avatarConfig\": {\n    \"type\": \"avatar\",\n    \"config\": {\n      \"in14\": {},\n      \"eubb\": {},\n      \"Duis_f\": {}\n    }\n  },\n  \"avatarReview\": {\n    \"status\": \"pending\",\n    \"submittedAt\": \"2026-09-23T10:30:00.000Z\",\n    \"decidedAt\": null,\n    \"previewUrl\": null\n  },\n  \"createdAt\": 605660400000,\n  \"updatedAt\": 1097013600000,\n  \"deletedAt\": null,\n  \"preferences\": {\n    \"locale\": \"en-US\",\n    \"fontSize\": 14,\n    \"theme\": \"dark\",\n    \"highContrast\": false,\n    \"reducedMotion\": false,\n    \"accent\": \"amber\",\n    \"density\": \"comfortable\",\n    \"conflictDisplay\": \"badge\",\n    \"dateFormat\": \"DD/MM/YYYY\",\n    \"timeFormat\": \"24h\",\n    \"weekStart\": \"monday\",\n    \"schedule\": {\n      \"showWeekNumbers\": true,\n      \"startHour\": 8,\n      \"endHour\": 20,\n      \"showWeekends\": true,\n      \"showDeclined\": false,\n      \"colorByGroup\": false,\n      \"eventStyle\": \"filled\"\n    }\n  },\n  \"dateOfBirth\": \"1995-04-23\",\n  \"country\": \"NL\"\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               },
               {
-                "id": "f0ba373a-12b7-4382-b5fa-d15923ac141b",
+                "id": "0d63e446-c475-4e32-8c9e-8ed75b6e55f5",
                 "name": "Invalid or malformed request",
                 "originalRequest": {
                   "url": {
@@ -969,12 +969,12 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"Lorem aliqua eu\",\n  \"details\": {}\n}",
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"BadRequest\",\n  \"message\": \"nostrud officia nisi commod\",\n  \"details\": {}\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               },
               {
-                "id": "fbf5b8d9-df11-4519-b95b-ddf235a20d7a",
+                "id": "1fe6f1aa-1868-4af7-a500-9c8681680831",
                 "name": "Authentication required",
                 "originalRequest": {
                   "url": {
@@ -1014,12 +1014,12 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"eiusmod eu\",\n  \"details\": {}\n}",
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Unauthorized\",\n  \"message\": \"laborum velit ut\",\n  \"details\": {}\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               },
               {
-                "id": "81fe41dc-6c54-460d-b3c6-c3585670f39e",
+                "id": "a3ff6436-acf1-4fc1-8b40-31fc1bca999f",
                 "name": "Insufficient permissions",
                 "originalRequest": {
                   "url": {
@@ -1059,12 +1059,12 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"in\",\n  \"details\": {}\n}",
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"Forbidden\",\n  \"message\": \"nostrud irure\",\n  \"details\": {}\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               },
               {
-                "id": "011aaeda-9a23-4391-802c-c1f6065d8c2b",
+                "id": "4711733e-6ce5-4931-ad25-eea622915d99",
                 "name": "Resource not found",
                 "originalRequest": {
                   "url": {
@@ -1104,12 +1104,12 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"enim velit ea\",\n  \"details\": {}\n}",
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"NotFound\",\n  \"message\": \"voluptate ea Lorem\",\n  \"details\": {}\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               },
               {
-                "id": "37fc8e7e-61b0-4396-a749-86a84c800ee3",
+                "id": "c412818c-7bb4-4fe3-9eea-bfca7d2c61ec",
                 "name": "Unexpected server-side error",
                 "originalRequest": {
                   "url": {
@@ -1149,7 +1149,7 @@
                     "value": "application/json"
                   }
                 ],
-                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"irure occaecat aliquip Duis\",\n  \"details\": {}\n}",
+                "body": "{\n  \"kind\": \"error\",\n  \"code\": \"InternalServerError\",\n  \"message\": \"ad occaecat nulla\",\n  \"details\": {}\n}",
                 "cookie": [],
                 "_postman_previewlanguage": "json"
               }
@@ -1172,7 +1172,7 @@
       }
     ],
     "info": {
-      "_postman_id": "995293c5-11db-461e-a003-a587f533cd72",
+      "_postman_id": "849f26d7-54c9-4054-a77a-8fb40803590e",
       "name": "Amesio - REST API",
       "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
       "description": {
